@@ -3,7 +3,11 @@
 # Disk Space Monitor - Checks root directory usage
 
 # Acceptable threshold
+<<<<<<< HEAD
 THRESHOLD="85"
+=======
+THRESHOLD="75"
+>>>>>>> hotfix/lower-threshold
 
 # Get current disk usage (percentage only)
 USAGE=$(df -h / | tail -1 | awk '{print $5}' | sed 's/%//')
